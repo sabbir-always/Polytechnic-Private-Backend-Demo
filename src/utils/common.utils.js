@@ -1,6 +1,6 @@
 export const corsConfiguration = {
     origin: (origin, callback) => {
-        const allowedOrigins = ['http://localhost:5173', 'https://polytechnic-private-home.vercel.app', 'https://polytechnic-private-home.netlify.app'];
+        const allowedOrigins = ['http://localhost:5173', 'https://polytechnic-private.vercel.app'];
         if (!origin || allowedOrigins.includes(origin)) {
             callback(null, true);
         } else {
